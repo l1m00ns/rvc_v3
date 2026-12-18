@@ -80,5 +80,5 @@ if errorlevel 1 (
 )
 start "" "http://127.0.0.1:7865/"
 echo RVC Studio est pret : http://127.0.0.1:7865/
-timeout /t 3 >nul
+ping -n 4 127.0.0.1 >nul
 exit /b 0
