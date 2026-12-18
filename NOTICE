@@ -1,0 +1,48 @@
+RVC Studio — NOTICE
+===================
+
+RVC Studio est une réimplémentation indépendante (« from scratch ») inspirée des
+fonctionnalités des projets suivants. Aucun code source de ces projets n'est
+redistribué dans ce dépôt ; les algorithmes et formats publics ont été réécrits.
+
+Projets de référence
+--------------------
+- Retrieval-based-Voice-Conversion-WebUI (RVC-Project)
+  https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI — licence MIT
+- VCClient / voice-changer (w-okada)
+  https://github.com/w-okada/voice-changer — licence MIT
+  Modèles de voix : https://huggingface.co/wok000/vcclient_model
+  Page d'origine : https://huggingface.co/wok000/vcclient000
+
+Composants et modèles tiers (téléchargés séparément, non inclus dans Git)
+--------------------------------------------------------------------------
+- PyTorch (BSD-3-Clause)
+- HuBERT / ContentVec — Facebook AI Research (MIT) ; poids via lj1995/VoiceConversionWebUI
+- RMVPE — estimateur de hauteur (licence MIT) ; poids via lj1995/VoiceConversionWebUI
+- Poids pré-entraînés RVC v1/v2 (RVC-Project, MIT) via lj1995/VoiceConversionWebUI
+- audio-separator (MIT) et modèles UVR MDX-Net ONNX (Ultimate Vocal Remover ;
+  consultez les licences des modèles sur le dépôt UVR / audio-separator)
+- FFmpeg (LGPL/GPL selon build) — fourni via imageio-ffmpeg
+- pyworld (licence MIT/BSD — voir le paquet)
+- LibreOffice non utilisé ; voir requirements.txt pour les bibliothèques Python
+- FastAPI (MIT), Uvicorn (BSD), React (MIT), Vite (MIT), Tauri (Apache-2.0/MIT),
+  Lucide Icons (ISC)
+- VB-CABLE — pilote gratuit VB-Audio (https://vb-audio.com/Cable/). Non
+  redistribué : RVC Studio télécharge le paquet officiel et lance l'installateur.
+  Le pilote reste soumis à la licence VB-Audio.
+
+Modèles Caméra Studio (téléchargés à la demande par l'utilisateur)
+------------------------------------------------------------------
+- SCRFD 10G et ArcFace R50 (InsightFace « buffalo_l », deepinsight/insightface) :
+  modèles publiés pour la recherche ; consultez la licence InsightFace
+  (usage non commercial pour les modèles pré-entraînés).
+- InSwapper 128 : modèle d'échange de visage d'InsightFace, diffusé publiquement
+  à des fins de recherche. Toute utilisation commerciale ou l'usurpation
+  d'identité sans consentement est interdite. Les auteurs de RVC Studio
+  déclinent toute responsabilité quant à l'usage de cette fonctionnalité.
+
+Licence du projet
+-----------------
+Le code original de RVC Studio (backend Python, interface React/Tauri, coque Rust)
+est fourni tel quel à des fins personnelles et éducatives (« as is », sans garantie).
+Respectez les licences des modèles, poids et pilotes que vous installez.

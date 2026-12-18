@@ -1,0 +1,44 @@
+# RVC Studio — dépendances Python du backend
+# Installation : .venv\Scripts\python.exe -m pip install -r requirements.txt
+# GPU NVIDIA : remplacez torch par la version CUDA (voir https://pytorch.org/get-started/locally/)
+
+# API
+fastapi>=0.110
+uvicorn>=0.29
+httpx>=0.27
+python-multipart>=0.0.9
+websockets>=12
+psutil>=5.9
+
+# Audio & calcul
+numpy>=1.26,<3
+scipy>=1.11
+soundfile>=0.12
+librosa>=0.10
+soxr>=0.3
+av>=12
+pillow>=10
+imageio-ffmpeg>=0.5
+
+# RVC / inférence / entraînement
+torch>=2.2
+transformers>=4.40
+tokenizers>=0.15
+safetensors>=0.4
+faiss-cpu>=1.8
+scikit-learn>=1.4
+onnx>=1.16
+onnxruntime>=1.17
+onnxscript>=0.1
+pyworld>=0.3.4
+
+# Séparation vocale UVR (MDX-Net ONNX)
+audio-separator>=0.30
+
+# Caméra Studio (face swap ONNX)
+opencv-python-headless>=4.9
+
+# Optionnels — installables aussi à la demande depuis l'interface (Ressources > Dépendances)
+# torchcrepe>=0.0.23
+# torchfcpe>=0.0.3
+# tensorboard>=2.16

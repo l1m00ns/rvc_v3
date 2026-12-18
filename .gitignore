@@ -1,0 +1,36 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Build frontend / Tauri
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/schemas/
+# Runtime data
+outputs/
+uploads/
+logs/
+config/
+models/registry.json
+assets/weights/*
+!assets/weights/.gitkeep
+assets/onnx/*
+assets/indices/*
+assets/hubert_base/*
+assets/rmvpe/*
+assets/fcpe/*
+assets/pretrained/*
+assets/pretrained_v2/*
+assets/uvr/*
+assets/camera/*
+assets/drivers/*
+assets/bin/*
+datasets/
+src-tauri/icons/android/
+src-tauri/icons/ios/
+# Temporaires
+.tmp/
+.upstream/
+*.log
